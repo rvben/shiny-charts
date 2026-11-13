@@ -229,10 +229,10 @@ impl Columns {
                     let token = if let Some(s) = v.as_str() {
                         format!("s{s}")
                     } else if let Some(n) = v.as_f64() {
-                        if v.is_i64() || v.is_u64() {
-                            if n.abs() > 9007199254740991. {
-                                return Err(PyValueError::new_err("Integer keys must be JavaScript-safe; use strings for large IDs"));
-                            }
+                        if (v.is_i64() || v.is_u64()) && n.abs() > 9007199254740991. {
+                            return Err(PyValueError::new_err(
+                                "Integer keys must be JavaScript-safe; use strings for large IDs",
+                            ));
                         }
                         format!("n{}", if n == 0. { 0. } else { n })
                     } else {
