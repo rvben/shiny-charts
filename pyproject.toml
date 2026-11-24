@@ -45,6 +45,7 @@ exclude = ["native/target", "**/__pycache__", "**/.pytest_cache"]
 include = ["src", "native", "frontend", "tests", "examples", "scripts", "docs", "bench/*.py", "README.md", "CHANGELOG.md", "CONTRIBUTING.md", "LICENSE", "THIRD_PARTY.md", "pyproject.toml", "uv.lock", "package.json", "package-lock.json", "Makefile"]
 
 [tool.uv]
+exclude-newer = "7 days"
 default-groups = ["dev", "adoption"]
 cache-keys = [{ file = "pyproject.toml" }, { file = "src/shiny_charts/_version.py" }]
 
