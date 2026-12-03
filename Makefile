@@ -58,3 +58,7 @@ portfolio:
 
 profile-dashboard:
 	uv run python bench/dashboard.py
+
+.PHONY: prepare-dependency-ci
+prepare-dependency-ci:
+	pipx install --force uv==0.12.5
