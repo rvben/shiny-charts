@@ -7,7 +7,7 @@ name = "shiny-charts"
 dynamic = ["version"]
 description = "Experimental, theme-aware interactive charts for Shiny for Python."
 requires-python = ">=3.10"
-dependencies = ["shiny>=1.5", "htmltools>=0.6"]
+dependencies = ["shiny>=1.9", "htmltools>=0.7"]
 license = "MIT"
 readme = "README.md"
 keywords = ["shiny", "charts", "dashboard", "echarts", "interactive"]
@@ -30,9 +30,9 @@ Repository = "https://github.com/rvben/shiny-charts"
 Issues = "https://github.com/rvben/shiny-charts/issues"
 
 [dependency-groups]
-dev = ["pytest>=8", "pytest-asyncio", "playwright>=1.50", "ruff", "pandas>=2", "polars>=1", "numpy>=1.26", "plotly>=6", "shiny-plotly>=0.4.3", "httpx"]
+dev = ["pytest>=8", "pytest-asyncio", "playwright>=1.65", "ruff", "pandas>=2", "polars>=1", "numpy>=1.26", "plotly>=6", "shiny-plotly>=0.6.0", "httpx"]
 
-adoption = ["shinyhub-bookmarks==0.5.2"]
+adoption = ["shinyhub-bookmarks==0.5.8"]
 
 [tool.hatch.version]
 path = "src/shiny_charts/_version.py"
@@ -48,6 +48,7 @@ include = ["src", "native", "frontend", "tests", "examples", "scripts", "docs", 
 exclude-newer = "7 days"
 default-groups = ["dev", "adoption"]
 cache-keys = [{ file = "pyproject.toml" }, { file = "src/shiny_charts/_version.py" }]
+constraint-dependencies = ["opentelemetry-api>=1.45.2", "setuptools>=84.2.1", "brotli>=1.2.1"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
