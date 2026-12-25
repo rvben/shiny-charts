@@ -36,7 +36,7 @@ jobs:
       - run: make browsers PLAYWRIGHT_ARGS=--with-deps
       - run: make check
       - name: Verify checked-in browser assets
-        run: git diff --exit-code -- src/shiny_charts/www
+        run: make check-assets
       - run: make check-wheel
 
   floor:
@@ -52,8 +52,8 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-      - run: npm ci
-      - run: uv run python scripts/check_floor.py --python 3.10 --install-browser
+      - run: make install-node
+      - run: make check-floor CHECK_FLOOR_ARGS=--install-browser
 
   browsers:
     name: ${{ matrix.browser }}
@@ -72,10 +72,9 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-      - run: npm ci
-      - run: uv sync --locked
-      - run: uv run playwright install --with-deps ${{ matrix.browser }}
-      - run: uv run pytest -q tests/test_browser.py tests/test_adoption.py tests/test_portfolio.py
+      - run: make sync
+      - run: make browsers PLAYWRIGHT_ARGS=--with-deps BROWSER=${{ matrix.browser }}
+      - run: make test-browser-engines
         env:
           SHINY_CHARTS_BROWSER: ${{ matrix.browser }}
 
