@@ -1,3 +1,7 @@
+# The declared shiny and htmltools minimums are a support promise that
+# scripts/check_floor.py tests. Raise them by hand, together with that script.
+ignore = ["shiny", "htmltools"]
+
 [cooldown]
 default = "7d"
 strict = true
