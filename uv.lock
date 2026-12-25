@@ -21,8 +21,8 @@ exclude-newer-span = "P7D"
 [manifest]
 constraints = [
     { name = "brotli", specifier = ">=1.2.1" },
-    { name = "opentelemetry-api", specifier = ">=1.45.2" },
-    { name = "setuptools", specifier = ">=84.1.0" },
+    { name = "opentelemetry-api", specifier = ">=1.46.2" },
+    { name = "setuptools", specifier = ">=84.2.1" },
 ]
 
 [[package]]
@@ -1316,7 +1316,7 @@ requires-dist = [
 provides-extras = ["native"]
 
 [package.metadata.requires-dev]
-adoption = [{ name = "shinyhub-bookmarks", specifier = "==0.5.2" }]
+adoption = [{ name = "shinyhub-bookmarks", specifier = "==0.5.10" }]
 dev = [
     { name = "httpx" },
     { name = "numpy", specifier = ">=1.26" },
@@ -1327,7 +1327,7 @@ dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "pytest-asyncio" },
     { name = "ruff" },
-    { name = "shiny-plotly", specifier = ">=0.4.3" },
+    { name = "shiny-plotly", specifier = ">=0.6.0" },
 ]
 
 [[package]]
@@ -1337,7 +1337,7 @@ source = { directory = "native" }
 
 [[package]]
 name = "shiny-plotly"
-version = "0.4.3"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "brotli", marker = "sys_platform != 'emscripten'" },
@@ -1345,9 +1345,9 @@ dependencies = [
     { name = "plotly" },
     { name = "shiny" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/99/be/87ff8e1bdea25c457fdd71043c79ba69fafe93e18a65e47d56606ac65d59/shiny_plotly-0.4.3.tar.gz", hash = "sha256:72ec83fb09887e2078ae1cd754d915e56a6141b1f4503555451a9d69e205b8ce", size = 90434, upload-time = "2026-09-25T09:22:23.643Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d4/d0/ee3b48feb090541d0acd41d937ed042b0a4fb344d9db9c1bfb512c54cfd4/shiny_plotly-0.6.0.tar.gz", hash = "sha256:9998d9eab645def09482f42070880a6e544d797afbb577681ce9cf478887158e", size = 181091, upload-time = "2026-10-08T21:15:09.591Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/bc/38ba2a2fa1ab3fa5237fb0763506371abba901413545421ad88b0a9fc43f/shiny_plotly-0.4.3-py3-none-any.whl", hash = "sha256:d84db7e17201fde66558691691da8e878293be858f6aab3901257fcab82b5490", size = 41092, upload-time = "2026-09-25T09:22:22.369Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/5c/46e5602c0bcb2f6796fc6a222c022356abec163e3a244961cfac3035d603/shiny_plotly-0.6.0-py3-none-any.whl", hash = "sha256:b946d3fd4b71403bd5c882a17b00afd3c670255e5e77be43211ac85e61d035f0", size = 77049, upload-time = "2026-10-08T21:15:08.388Z" },
 ]
 
 [[package]]
@@ -1367,14 +1367,14 @@ wheels = [
 
 [[package]]
 name = "shinyhub-bookmarks"
-version = "0.5.2"
+version = "0.5.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "shiny" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e6/e6/41c8ef8501f49fd85095ab307a349dda3fbc4af284f1109a23ca7ef60206/shinyhub_bookmarks-0.5.2.tar.gz", hash = "sha256:e020809a0f4360aea2931ff74806df072170c2d138caf3d7e7ff4513156215b0", size = 27632, upload-time = "2026-09-25T09:24:40.958Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/57/9f418494f5213e656ea344e269f4dec39874728b7f8cfbe16df72b276e37/shinyhub_bookmarks-0.5.10.tar.gz", hash = "sha256:f059c3b826fee33283f580f3764036f16c6add4660ca4012753fee70f505266f", size = 60565, upload-time = "2026-12-01T19:16:03.524Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ea/81/0dfbb2cd2e1e56b7731f427c1b04c0be0734bfaced9bb300d32380863d4e/shinyhub_bookmarks-0.5.2-py3-none-any.whl", hash = "sha256:50a04d910193cdbfdeebd5a98f722d3648df9358159b16569285fc7047fb76ef", size = 19806, upload-time = "2026-09-25T09:24:39.751Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/91/7353607a89f252871f9516db2d7eafa3d041646736f63f929c9ce1c8e80d/shinyhub_bookmarks-0.5.10-py3-none-any.whl", hash = "sha256:615dfdb2668c3b9e571203f46bca1b7abb3131547c97b54e475a42d7546c43e5", size = 30211, upload-time = "2026-12-01T19:16:02.414Z" },
 ]
 
 [[package]]
