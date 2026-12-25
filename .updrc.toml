@@ -1,6 +1,10 @@
 # The declared shiny and htmltools minimums are a support promise that
 # scripts/check_floor.py tests. Raise them by hand, together with that script.
-ignore = ["shiny", "htmltools"]
+#
+# playwright stays at the locked 1.63: with 1.65 and 1.66 the browser tests in
+# tests/test_portfolio.py time out intermittently in CI. Remove it from this
+# list to try a newer release.
+ignore = ["shiny", "htmltools", "playwright"]
 
 [cooldown]
 default = "7d"
